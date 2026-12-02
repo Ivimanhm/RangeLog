@@ -1,0 +1,58 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin: 0 0 17px;
+}
+.field > span {
+  font: 9px var(--mono);
+  color: #b9bdb6;
+  letter-spacing: 0.3px;
+}
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.field-row .field {
+  margin-bottom: 0;
+}
+input,
+textarea {
+  width: 100%;
+  min-width: 0;
+  background: #090e10;
+  border: 1px solid #505950;
+  border-radius: 7px;
+  color: var(--text);
+  padding: 12px;
+  font-size: 14px;
+  min-height: 46px;
+}
+input[type="date"] {
+  font-size: 12px;
+  padding: 10px 8px;
+}
+input[type="month"] {
+  border: 0;
+  background: transparent;
+  padding: 0 3px;
+  min-height: 36px;
+  width: 150px;
+  font-size: 12px;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+input:focus,
+textarea:focus {
+  border-color: var(--amber);
+  outline: 2px solid var(--amber);
+  outline-offset: -2px;
+  box-shadow: none;
+}
+.filter-panel .text-button {
+  margin-bottom: -10px;
+}

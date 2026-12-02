@@ -1,0 +1,25 @@
+{
+  "extends": "../../src/frontend/tsconfig.json",
+  "compilerOptions": {
+    "typeRoots": ["../../src/frontend/node_modules/@types"],
+    "types": ["node"],
+    "baseUrl": "../../src/frontend",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ],
+      "vitest": [
+        "node_modules/vitest"
+      ],
+      "@playwright/test": [
+        "node_modules/@playwright/test"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts"
+  ],
+  "exclude": [
+    "../build"
+  ]
+}

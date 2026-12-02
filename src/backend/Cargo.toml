@@ -1,0 +1,43 @@
+[package]
+name = "rangelog"
+version = "1.0.0"
+description = "Registro personal de tiro deportivo"
+authors = ["RangeLog"]
+edition = "2021"
+autotests = false
+
+[lib]
+name = "rangelog_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.38", features = ["bundled"] }
+base64 = "0.22"
+uuid = { version = "1", features = ["v4"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[[test]]
+name = "contracts"
+path = "../../tests/backend/unit/app/contracts.rs"
+
+[[test]]
+name = "services"
+path = "../../tests/backend/unit/services/services.rs"
+
+[[test]]
+name = "validation"
+path = "../../tests/backend/unit/validation/validation.rs"

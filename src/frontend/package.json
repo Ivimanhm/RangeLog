@@ -1,0 +1,40 @@
+{
+  "name": "rangelog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "tsc --noEmit && tsc --project ../../tests/frontend/tsconfig.json",
+    "doctor": "react-doctor . --yes --no-telemetry --blocking warning",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "tauri": "node ../../package/scripts/android/tauri.mjs",
+    "android:dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ../../package/scripts/android/debug.ps1",
+    "android:build": "powershell -NoProfile -ExecutionPolicy Bypass -File ../../package/scripts/android/build.ps1",
+    "android:debug": "powershell -NoProfile -ExecutionPolicy Bypass -File ../../package/scripts/android/debug.ps1",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"../../tests/frontend/**/*.ts\" \"../../package/scripts/**/*.mjs\" \"*.{ts,json}\" index.html"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@fontsource/space-grotesk": "^5.2.0",
+    "@tauri-apps/api": "~2.12.0",
+    "@tauri-apps/plugin-dialog": "^2.6.0",
+    "@tauri-apps/plugin-fs": "^2.4.0",
+    "lucide-preact": "^0.468.0",
+    "preact": "^10.28.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@preact/preset-vite": "^2.10.0",
+    "@tauri-apps/cli": "^2.10.0",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "react-doctor": "0.9.23",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^5.1.2"
+  }
+}

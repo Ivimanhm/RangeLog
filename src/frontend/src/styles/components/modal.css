@@ -1,0 +1,45 @@
+.modal {
+  color: var(--text);
+  background: linear-gradient(140deg, #172022, #0a0f11);
+  border: 1px solid #6e7466;
+  border-radius: 15px;
+  width: calc(100% - 28px);
+  max-width: 440px;
+  padding: 20px;
+  max-height: calc(
+    100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 48px
+  );
+  overscroll-behavior: contain;
+}
+.modal.wide {
+  max-width: 500px;
+}
+.modal::backdrop {
+  background: #020506dc;
+  backdrop-filter: blur(7px);
+}
+.modal > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #3c463c;
+  margin: -7px 0 20px;
+  padding: 0 0 9px;
+}
+.modal > header h2 {
+  font-size: 17px;
+  letter-spacing: 0.3px;
+  font-weight: 400;
+}
+.modal > header .icon-button {
+  margin-right: -9px;
+}
+.modal > p {
+  font-size: 13px;
+  color: #b7c0b5;
+  line-height: 1.8;
+}
+.modal .actions {
+  margin-top: 24px;
+}

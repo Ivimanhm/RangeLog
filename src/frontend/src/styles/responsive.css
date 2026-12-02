@@ -1,0 +1,112 @@
+@media (min-width: 600px) {
+  body {
+    background:
+      radial-gradient(ellipse at 50% 20%, #29302c55, transparent 65%), #050809;
+  }
+  .app-shell {
+    border-left: 1px solid #394037;
+    border-right: 1px solid #394037;
+    box-shadow: 0 0 100px #0008;
+  }
+  .hero {
+    height: 220px;
+  }
+  main {
+    padding: 0 26px;
+  }
+  .brand-row {
+    padding-top: 24px;
+  }
+  .section-title h2 {
+    font-size: 13px;
+  }
+  .section-title > span {
+    font-size: 8px;
+  }
+  .session-info strong {
+    font-size: 14px;
+  }
+  .stat-card {
+    padding: 14px;
+  }
+  .stat-card h3 {
+    font-size: 10px;
+  }
+  .stat-value {
+    font-size: 32px;
+  }
+  .keypad button {
+    height: 65px;
+  }
+}
+@media (max-width: 365px) {
+  main {
+    padding: 0 15px;
+  }
+  .brand-row {
+    padding-left: 20px;
+    padding-right: 18px;
+  }
+  .brand h1 {
+    font-size: 27px;
+  }
+  .brand p {
+    font-size: 8px;
+  }
+  .stat-card {
+    padding: 12px 9px;
+    gap: 8px;
+  }
+  .stat-value {
+    font-size: 26px;
+  }
+  .stat-value small {
+    font-size: 6px;
+  }
+  .stat-card h3 {
+    font-size: 8px;
+  }
+  .section-title h2 {
+    font-size: 10px;
+  }
+  .section-title > span {
+    font-size: 6px;
+  }
+  .session-info strong {
+    font-size: 11px;
+  }
+  .session-row {
+    gap: 9px;
+  }
+  .session-score {
+    font-size: 21px;
+  }
+  .score-main > strong {
+    font-size: 56px;
+    min-width: 150px;
+  }
+  .score-display {
+    gap: 11px;
+  }
+  .score-display dl {
+    font-size: 9px;
+    padding-left: 10px;
+    width: 110px;
+  }
+  .button {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+  .data-menu-row {
+    gap: 12px;
+  }
+  .data-menu-row strong {
+    font-size: 14px;
+  }
+  .data-menu-row small {
+    font-size: 7px;
+  }
+  .modal {
+    padding: 15px;
+  }
+}

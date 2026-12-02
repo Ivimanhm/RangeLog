@@ -1,0 +1,136 @@
+.hero-home .hero-art {
+  background-position: 30% 55%;
+}
+.brand p {
+  font-size: 10px;
+  letter-spacing: 0.8px;
+}
+.version-badge {
+  padding: 5px;
+  background: #090c0e77;
+  border-radius: 4px;
+}
+.hero-calculator .hero-art {
+  background-image:
+    linear-gradient(to bottom, #090c0ed9, transparent 58%, #090c0e),
+    url("../assets/art/calculator.jpg");
+}
+.stat-card h3 {
+  font-size: 9px;
+  letter-spacing: 0;
+}
+.stat-value small {
+  font-size: 8px;
+}
+.section-title > span {
+  font-size: 8px;
+}
+.session-info small {
+  font-size: 10px;
+}
+.data-menu-row small {
+  font-size: 10px;
+}
+.field > span {
+  font-size: 11px;
+}
+.calendar-grid .weekday {
+  font-size: 10px;
+}
+.calendar-grid button {
+  font-size: 12px;
+}
+.calendar-grid button {
+  height: 44px;
+}
+.gallery-caption {
+  min-height: 44px;
+  align-items: center;
+}
+.photo-preview > .icon-button {
+  height: 44px;
+  width: 44px;
+}
+.toast {
+  top: auto;
+  right: auto;
+  margin: 0;
+}
+.page-calculator .keypad {
+  gap: 9px;
+}
+.page-calculator .keypad button {
+  height: 52px;
+}
+.page-calculator .score-display {
+  margin-bottom: 20px;
+}
+.page-calculator .section-title {
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+.page-calculator .shots {
+  min-height: 32px;
+}
+.page-calculator .calc-actions {
+  margin-top: 14px;
+}
+@media (min-height: 900px) {
+  .page-calculator .keypad button {
+    height: 57px;
+  }
+}
+@media (max-width: 365px) {
+  .brand p {
+    font-size: 8px;
+  }
+  .stat-card h3 {
+    font-size: 9px;
+  }
+  .stat-value small {
+    font-size: 6px;
+  }
+  .section-title > span {
+    font-size: 7px;
+  }
+  .data-menu-row small {
+    font-size: 8px;
+  }
+}
+.field-error {
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.active-filters {
+  padding: 10px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.session-info small,
+.list-meta,
+.list-meta > span,
+.stat-card h3,
+.gallery-caption small {
+  font-size: 11px;
+}
+.chart summary {
+  cursor: pointer;
+  font-size: 12px;
+  padding: 10px 0;
+}
+.chart table {
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+  border-collapse: collapse;
+}
+.chart th,
+.chart td {
+  padding: 6px;
+  border-bottom: 1px solid var(--subtle);
+}
+.photo-stage:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}

@@ -1,0 +1,9 @@
+PRAGMA foreign_keys = ON;
+BEGIN IMMEDIATE;
+CREATE TABLE sessions (id TEXT PRIMARY KEY, date TEXT NOT NULL, distance REAL NOT NULL, notes TEXT NOT NULL);
+CREATE INDEX sessions_date ON sessions(date DESC);
+CREATE TABLE targets (id TEXT PRIMARY KEY, session_id TEXT NOT NULL REFERENCES sessions(id) ON DELETE CASCADE, position INTEGER NOT NULL, score INTEGER NOT NULL CHECK(score >= 0), shots TEXT NOT NULL);
+CREATE TABLE photos (target_id TEXT PRIMARY KEY REFERENCES targets(id) ON DELETE CASCADE, path TEXT NOT NULL, name TEXT NOT NULL, mime TEXT NOT NULL);
+CREATE TABLE preferences (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+PRAGMA user_version = 1;
+COMMIT;

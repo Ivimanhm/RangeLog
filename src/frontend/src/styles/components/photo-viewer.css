@@ -1,0 +1,46 @@
+.photo-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.photo-tools output {
+  min-width: 64px;
+  text-align: center;
+  font: 12px var(--mono);
+}
+.photo-stage {
+  width: 100%;
+  height: min(56dvh, 500px);
+  overflow: hidden;
+  position: relative;
+  background: #070b0d;
+  border-radius: 8px;
+  touch-action: none;
+  user-select: none;
+  overscroll-behavior: contain;
+}
+.photo-stage.zoomed {
+  cursor: grab;
+}
+.photo-stage.zoomed:active {
+  cursor: grabbing;
+}
+.photo-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+}
+.modal > .photo-hint {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 11px;
+}
+.photo-preview .photo-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+}

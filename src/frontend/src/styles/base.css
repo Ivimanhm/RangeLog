@@ -1,0 +1,85 @@
+:root {
+  font-family: "Space Grotesk", sans-serif;
+  color: #eeeae2;
+  background: #090c0e;
+  font-synthesis: none;
+  --bg: #090c0e;
+  --panel: #101416;
+  --line: #525653;
+  --subtle: #252b2c;
+  --text: #eeeae2;
+  --muted: #999e9c;
+  --amber: #eab779;
+  --amber-dim: #ad8050;
+  --danger: #e6a49b;
+  --radius: 11px;
+  --mono: "IBM Plex Mono", monospace;
+  --nav-height: 64px;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+html {
+  touch-action: pan-x pan-y;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+a,
+input,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  cursor: pointer;
+  color: inherit;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+button:focus-visible,
+a:focus-visible,
+label.button:focus-within {
+  outline: 2px solid var(--amber);
+  outline-offset: 4px;
+}
+button {
+  touch-action: manipulation;
+}
+button svg {
+  flex-shrink: 0;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+button {
+  border: 0;
+  background: none;
+}
+svg {
+  vertical-align: middle;
+}
+::selection {
+  background: #a67a48;
+  color: white;
+}
